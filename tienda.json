@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 3,
+  "revision": 4,
   "programas": [
     {
       "id": "creador-de-stickers-app-del-movil",
@@ -82,15 +82,15 @@
     },
     {
       "id": "cristal",
-      "nombre": "Órbita",
-      "resumen": "Tu escritorio en órbita: avisos del móvil, la isla de arriba, música a lo grande y widgets.",
-      "descripcion": "Los avisos del móvil y del PC en la isla de arriba en el centro, «Ahora suena» a pantalla completa con la letra sincronizada, widgets en el escritorio, tu calendario con Lucero y Gym Tracker, el modo juego y esta tienda. Antes se llamaba Cristal.",
-      "novedades": "La Tienda: programas, apps del móvil y extensiones del navegador con un clic.\nCristal se actualiza solo desde la Tienda y avisa de las versiones nuevas.",
-      "version": "2026.11.18.2121",
-      "publicado": "2026-11-18T21:25:25.0334724Z",
-      "tamano": 99264000,
-      "sha256": "e0f14e01990f2b88b8fb3389abb21bfe5038f1f19fc847d5061994a7f12a0940",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/Instalar-Cristal.exe",
+      "nombre": "Orbit",
+      "resumen": "La isla de arriba, la Interfaz (Ctrl+Shift+F12) y Moon (Ctrl+Shift+F7): tu móvil, tu música y tu día en el PC.",
+      "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Moon con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa con la letra sincronizada y el modo juego. Antes se llamaba Cristal.",
+      "novedades": "Ahora se llama Orbit: la isla, la Interfaz (Ctrl+Shift+F12) y Moon (Ctrl+Shift+F7).\nLa Interfaz, rediseñada en negro con widgets: tu agenda, los minutos escuchados, los avisos y tu PC.\nLa isla, con pestañas: música, controles, sistema, portapapeles y temporizador.\nEl acceso del menú Inicio pasa a llamarse Orbit.",
+      "version": "2026.12.1.2013",
+      "publicado": "2026-12-01T20:16:54.035640Z",
+      "tamano": 100219392,
+      "sha256": "334dfc213bd4abdcf0f8af00a680d13ca0ba044d2e591307d9bf7a4db3dfbe5f",
+      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.1.2013/Instalar-Orbit.exe",
       "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/icono-cfc5f26f.png",
       "capturas": [
         "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-1-2bf33b41.jpg",
@@ -99,7 +99,7 @@
       ],
       "tipo": "instalador",
       "argumentos": "",
-      "registro": "Cristal",
+      "registro": "Orbit",
       "abrir": ""
     },
     {
