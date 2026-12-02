@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 4,
+  "revision": 5,
   "programas": [
     {
       "id": "creador-de-stickers-app-del-movil",
@@ -82,16 +82,16 @@
     },
     {
       "id": "cristal",
-      "nombre": "Orbit",
+      "nombre": "Elysium",
       "resumen": "La isla de arriba, la Interfaz (Ctrl+Shift+F12) y Moon (Ctrl+Shift+F7): tu móvil, tu música y tu día en el PC.",
-      "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Moon con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa con la letra sincronizada y el modo juego. Antes se llamaba Cristal.",
-      "novedades": "Ahora se llama Orbit: la isla, la Interfaz (Ctrl+Shift+F12) y Moon (Ctrl+Shift+F7).\nLa Interfaz, rediseñada en negro con widgets: tu agenda, los minutos escuchados, los avisos y tu PC.\nLa isla, con pestañas: música, controles, sistema, portapapeles y temporizador.\nEl acceso del menú Inicio pasa a llamarse Orbit.",
-      "version": "2026.12.1.2013",
-      "publicado": "2026-12-01T20:16:54.035640Z",
-      "tamano": 100219392,
-      "sha256": "334dfc213bd4abdcf0f8af00a680d13ca0ba044d2e591307d9bf7a4db3dfbe5f",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.1.2013/Instalar-Orbit.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/icono-cfc5f26f.png",
+      "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Moon con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa y la ventana de letra sincronizada, y el modo juego. Antes se llamaba Orbit (y antes, Cristal).",
+      "novedades": "Ahora se llama Elysium, con logo nuevo: el templo del Ágora. Tus ajustes y widgets se quedan como estaban.\nLetras palabra a palabra (de Apple Music, Deezer y otras fuentes), y con Vaitor la sincronía se aprende sola escuchando cada canción y se guarda para la próxima vez.\nVentana de letra desde la isla: se estira y cambia de diseño, con la portada de fondo y una barra para arrastrar.\nLa música del móvil en la isla y en la letra (con la app de Vaitor), y el PC como altavoz Bluetooth del móvil.",
+      "version": "2026.12.2.805",
+      "publicado": "2026-12-02T08:07:53.535508Z",
+      "tamano": 100498432,
+      "sha256": "8614b33f6f11a682bac6c2cf0faff4d5154024cdf574ee5c8e35f6f3f5a30aa5",
+      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.2.805/Instalar-Elysium.exe",
+      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.2.805/icono-elysium.png",
       "capturas": [
         "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-1-2bf33b41.jpg",
         "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-2-5e9dfdff.jpg",
@@ -99,7 +99,7 @@
       ],
       "tipo": "instalador",
       "argumentos": "",
-      "registro": "Orbit",
+      "registro": "Elysium",
       "abrir": ""
     },
     {
