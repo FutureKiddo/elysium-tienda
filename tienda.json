@@ -1,7 +1,25 @@
 {
   "formato": 1,
-  "revision": 5,
+  "revision": 6,
   "programas": [
+    {
+      "id": "apolus",
+      "nombre": "Apolus",
+      "resumen": "Tu música del PC y de YouTube Music, con letras que van al segundo.",
+      "descripcion": "La música de tu carpeta y la de YouTube Music para buscar, escuchar y guardar sin conexión. Letras palabra a palabra, Laboratorio de sonido (ecualizador, escenario, 8D, reverb) y Enlace con el móvil: pasa lo que suena de uno a otro o usa uno como mando del otro. Puedes traer tus listas y tu historial de Spotify.\nEs de código abierto: github.com/FutureKiddo/apolus",
+      "novedades": "Primera versión en la tienda.\nEl laurel es su icono.\nApunta cada escucha para el resumen del año.",
+      "version": "0.12.3",
+      "publicado": "2026-12-10T00:54:45.3239499Z",
+      "tamano": 76736000,
+      "sha256": "45a6b4e40db1b05ccdd0a2d4f495f0d70e0be4aa9585d1183950dd059ae9426e",
+      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus%400.12.3/Instalar-Apolus-0.12.3.exe",
+      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus%400.12.3/icono-e779b4a4.png",
+      "capturas": [],
+      "tipo": "instalador",
+      "argumentos": "",
+      "registro": "",
+      "abrir": ""
+    },
     {
       "id": "creador-de-stickers-app-del-movil",
       "nombre": "Creador de stickers: app del móvil",
