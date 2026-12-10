@@ -1,7 +1,25 @@
 {
   "formato": 1,
-  "revision": 6,
+  "revision": 7,
   "programas": [
+    {
+      "id": "apolus-para-android",
+      "nombre": "Apolus para Android",
+      "resumen": "Apolus en tu móvil: tu música y la de YouTube Music, con letras al segundo y widgets.",
+      "descripcion": "El mismo Apolus del PC, en Android 10 o más nuevo: música del móvil y de YouTube Music, letras palabra a palabra, Laboratorio de sonido, widgets y Enlace con el PC y la tablet.\nEs de código abierto: github.com/FutureKiddo/apolus",
+      "novedades": "Primera versión en la tienda.\nEl laurel es su icono.\nApunta cada escucha para el resumen del año.",
+      "version": "0.12.3",
+      "publicado": "2026-12-10T00:54:56.0651843Z",
+      "tamano": 7936973,
+      "sha256": "750863a21499e2f82e8466d49a8754a65ccfadb6604b51d9c627bc7ecb90ce5f",
+      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus-para-android%400.12.3/Apolus-0.12.3.apk",
+      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus-para-android%400.12.3/icono-e779b4a4.png",
+      "capturas": [],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": ""
+    },
     {
       "id": "apolus",
       "nombre": "Apolus",
