@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 7,
+  "revision": 8,
   "programas": [
     {
       "id": "apolus-para-android",
@@ -12,8 +12,8 @@
       "publicado": "2026-12-10T00:54:56.0651843Z",
       "tamano": 7936973,
       "sha256": "750863a21499e2f82e8466d49a8754a65ccfadb6604b51d9c627bc7ecb90ce5f",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus-para-android%400.12.3/Apolus-0.12.3.apk",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus-para-android%400.12.3/icono-e779b4a4.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.12.3/Apolus-0.12.3.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.12.3/icono-e779b4a4.png",
       "capturas": [],
       "tipo": "android",
       "argumentos": "",
@@ -30,8 +30,8 @@
       "publicado": "2026-12-10T00:54:45.3239499Z",
       "tamano": 76736000,
       "sha256": "45a6b4e40db1b05ccdd0a2d4f495f0d70e0be4aa9585d1183950dd059ae9426e",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus%400.12.3/Instalar-Apolus-0.12.3.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/apolus%400.12.3/icono-e779b4a4.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus%400.12.3/Instalar-Apolus-0.12.3.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus%400.12.3/icono-e779b4a4.png",
       "capturas": [],
       "tipo": "instalador",
       "argumentos": "",
@@ -48,8 +48,8 @@
       "publicado": "2026-11-18T21:25:49.745041Z",
       "tamano": 46373,
       "sha256": "175e99554c0a84260cf48230116a57f98308764efee0225036e0445170cf8c53",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/creador-de-stickers-app-del-movil%401.0/Stickers-app-del-movil.apk",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/creador-de-stickers-app-del-movil%401.0/icono-fc6651af.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/creador-de-stickers-app-del-movil%401.0/Stickers-app-del-movil.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/creador-de-stickers-app-del-movil%401.0/icono-fc6651af.png",
       "capturas": [],
       "tipo": "android",
       "argumentos": "",
@@ -66,8 +66,8 @@
       "publicado": "2026-11-18T21:25:45.515298Z",
       "tamano": 46854,
       "sha256": "79baf4e4e6805101cd3486bb30b08c1132271141514b5d9dce5eeeb41e4bd404",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/enfoque%401.0.0/Enfoque-1.0.0.zip",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/enfoque%401.0.0/icono-c9e7d034.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/enfoque%401.0.0/Enfoque-1.0.0.zip",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/enfoque%401.0.0/icono-c9e7d034.png",
       "capturas": [],
       "tipo": "extension",
       "argumentos": "",
@@ -84,11 +84,11 @@
       "publicado": "2026-11-18T21:25:41.4232028Z",
       "tamano": 34440286,
       "sha256": "c762979b3b7675195ec31189e696f8da5ca259a7ce503156827797b50caae6eb",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero-para-android%401.18.0/Lucero-1.18.0.apk",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero-para-android%401.18.0/icono-2dd3bedb.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero-para-android%401.18.0/Lucero-1.18.0.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero-para-android%401.18.0/icono-2dd3bedb.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero-para-android%401.18.0/captura-87a347ee.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero-para-android%401.18.0/captura-1fa235d1.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero-para-android%401.18.0/captura-87a347ee.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero-para-android%401.18.0/captura-1fa235d1.jpg"
       ],
       "tipo": "android",
       "argumentos": "",
@@ -105,11 +105,11 @@
       "publicado": "2026-11-18T21:25:32.1334811Z",
       "tamano": 16930073,
       "sha256": "b82a06410f2cdca4fba8cf998dcac6a1d0ba88597dcf139371892921044c2308",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero%401.18.0/Lucero-1.18.0-Instalador.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero%401.18.0/icono-2dd3bedb.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero%401.18.0/Lucero-1.18.0-Instalador.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero%401.18.0/icono-2dd3bedb.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero%401.18.0/captura-87a347ee.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/lucero%401.18.0/captura-1fa235d1.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero%401.18.0/captura-87a347ee.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/lucero%401.18.0/captura-1fa235d1.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
@@ -119,19 +119,19 @@
     {
       "id": "cristal",
       "nombre": "Elysium",
-      "resumen": "La isla de arriba, la Interfaz (Ctrl+Shift+F12) y Moon (Ctrl+Shift+F7): tu móvil, tu música y tu día en el PC.",
-      "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Moon con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa y la ventana de letra sincronizada, y el modo juego. Antes se llamaba Orbit (y antes, Cristal).",
+      "resumen": "La isla de arriba, la Interfaz (Ctrl+Shift+F12) y Ágora (Ctrl+Shift+F7): tu móvil, tu música y tu día en el PC.",
+      "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Ágora con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa y la ventana de letra sincronizada, y el modo juego. Antes se llamaba Orbit (y antes, Cristal).",
       "novedades": "Ahora se llama Elysium, con logo nuevo: el templo del Ágora. Tus ajustes y widgets se quedan como estaban.\nLetras palabra a palabra (de Apple Music, Deezer y otras fuentes), y con Vaitor la sincronía se aprende sola escuchando cada canción y se guarda para la próxima vez.\nVentana de letra desde la isla: se estira y cambia de diseño, con la portada de fondo y una barra para arrastrar.\nLa música del móvil en la isla y en la letra (con la app de Vaitor), y el PC como altavoz Bluetooth del móvil.",
       "version": "2026.12.2.805",
       "publicado": "2026-12-02T08:07:53.535508Z",
       "tamano": 100498432,
       "sha256": "8614b33f6f11a682bac6c2cf0faff4d5154024cdf574ee5c8e35f6f3f5a30aa5",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.2.805/Instalar-Elysium.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.12.2.805/icono-elysium.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.2.805/Instalar-Elysium.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.2.805/icono-elysium.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-1-2bf33b41.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-2-5e9dfdff.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/cristal%402026.11.18.2121/captura-3-913770ac.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.11.18.2121/captura-1-2bf33b41.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.11.18.2121/captura-2-5e9dfdff.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.11.18.2121/captura-3-913770ac.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
@@ -148,8 +148,8 @@
       "publicado": "2026-11-18T08:23:09.4404885Z",
       "tamano": 28716293,
       "sha256": "6192ce9dc381752af5f8a191539ecdef1978947ad3fe14d0af56aaac5024953b",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/generador-de-contrasenas%402.0/GeneradorContrasenas.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/generador-de-contrasenas%402.0/icono.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/generador-de-contrasenas%402.0/GeneradorContrasenas.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/generador-de-contrasenas%402.0/icono.png",
       "capturas": [],
       "tipo": "programa",
       "argumentos": "",
@@ -166,8 +166,8 @@
       "publicado": "2026-11-18T07:37:27.6419236Z",
       "tamano": 112919816,
       "sha256": "f1a4d19734c16c6f76cd197defabab6acee32365645690f56b1ca9474f450168",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/creador-de-stickers%401.0.0/Instalar-Creador-de-stickers-1.0.0.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/creador-de-stickers%401.0.0/icono.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/creador-de-stickers%401.0.0/Instalar-Creador-de-stickers-1.0.0.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/creador-de-stickers%401.0.0/icono.png",
       "capturas": [],
       "tipo": "instalador",
       "argumentos": "",
@@ -184,13 +184,13 @@
       "publicado": "2026-11-18T07:37:17.3557657Z",
       "tamano": 153574432,
       "sha256": "86a95bf58e3c9f3ba62bc3bd0bd4d81b53f48f1831d81d42959175118e4aec04",
-      "archivo": "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/Instalar-Conversor-1.2.0.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/icono.png",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/Instalar-Conversor-1.2.0.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/icono.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/captura-b9ecf134.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/captura-8afbb52a.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/captura-168f3118.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/conversor%401.2.0/captura-30bd4450.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/captura-b9ecf134.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/captura-8afbb52a.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/captura-168f3118.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/conversor%401.2.0/captura-30bd4450.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
@@ -208,10 +208,10 @@
       "tamano": 149573856,
       "sha256": "08d7f5519f32e3d6635312745164d4cb18836010129108ce1a65e55bd7c781a5",
       "archivo": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-win-Setup.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/filee%402.5.0/icono-1847d1df.png",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/filee%402.5.0/icono-1847d1df.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/filee%402.5.0/captura-1-3e3b3f14.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/filee%402.5.0/captura-2-b98545c4.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/filee%402.5.0/captura-1-3e3b3f14.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/filee%402.5.0/captura-2-b98545c4.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
@@ -229,10 +229,10 @@
       "tamano": 71287512,
       "sha256": "1665da815ca702bbbd246d3a0d7b8486f46b0290f7c0a146e79a1de8eb1f2fde",
       "archivo": "https://github.com/krezio/roomy/releases/download/v0.1.5/Roomy-Setup.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/roomy%400.1.5/icono-7de0dc96.png",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/roomy%400.1.5/icono-7de0dc96.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/roomy%400.1.5/captura-1-e820193c.jpg",
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/roomy%400.1.5/captura-2-d8f37994.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/roomy%400.1.5/captura-1-e820193c.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/roomy%400.1.5/captura-2-d8f37994.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
@@ -250,9 +250,9 @@
       "tamano": 273148928,
       "sha256": "e615daa41730f8b7a9aba3942e1cdfd27e235e1b8bc0df7be9be8c99c211f22f",
       "archivo": "https://download.screenforge.co/stable/win-v0.10.0/ScreenforgeSetup.exe",
-      "icono": "https://github.com/FutureKiddo/cristal-tienda/releases/download/screenforge%400.10.0/icono-23e4ad71.png",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/screenforge%400.10.0/icono-23e4ad71.png",
       "capturas": [
-        "https://github.com/FutureKiddo/cristal-tienda/releases/download/screenforge%400.10.0/captura-1-35ca660c.jpg"
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/screenforge%400.10.0/captura-1-35ca660c.jpg"
       ],
       "tipo": "instalador",
       "argumentos": "",
