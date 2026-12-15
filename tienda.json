@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 11,
+  "revision": 12,
   "programas": [
     {
       "id": "apolus-para-android",
@@ -121,13 +121,13 @@
       "nombre": "Elysium",
       "resumen": "La isla de arriba, la Interfaz (Ctrl+Shift+F12) y Ágora (Ctrl+Shift+F7): tu móvil, tu música y tu día en el PC.",
       "descripcion": "La isla arriba en el centro (música, avisos, llamadas, temporizador y controles), la Interfaz con Ctrl+Shift+F12 (tus chats, tu agenda, el sonido y el PC sin salir del juego), Ágora con Ctrl+Shift+F7 (ajustes, estilos, widgets y esta tienda), «Ahora suena» a pantalla completa y la ventana de letra sincronizada, y el modo juego. Antes se llamaba Orbit (y antes, Cristal).",
-      "novedades": "Todo se llama ya Elysium: el programa, su carpeta y los accesos. La instalación vieja de Cristal se quita sola y tus ajustes se quedan como estaban.\nLa Interfaz (Ctrl+Shift+F12) se abre más rápido: primero aparece lo que ves y lo pesado se carga justo después, así ya no se queda solo el desenfoque. Si algo tarda, se arregla solo.\nMenos trabajo en segundo plano cuando el enlace con el móvil no está disponible.",
-      "version": "2026.12.15.1245",
-      "publicado": "2026-12-15T17:29:45.317822Z",
-      "tamano": 100641792,
-      "sha256": "999015a679ced47238498d786b9e7367417adf06d8d521ebe868f29e1597d15f",
-      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.15.1245/Instalar-Elysium.exe",
-      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.15.1245/icono-elysium.png",
+      "novedades": "La Tienda ya usa su nombre nuevo: publicar programas desde Ágora vuelve a funcionar. Pequeños arreglos internos.",
+      "version": "2026.12.15.2257",
+      "publicado": "2026-12-15T23:01:25Z",
+      "tamano": 100644864,
+      "sha256": "77cb1bd0911e1a356a1aebe332c64846ae446a489c42d042ca40d8dc1a938994",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.15.2257/Instalar-Elysium.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.12.15.2257/icono-elysium.png",
       "capturas": [
         "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.11.18.2121/captura-1-2bf33b41.jpg",
         "https://github.com/FutureKiddo/elysium-tienda/releases/download/cristal%402026.11.18.2121/captura-2-5e9dfdff.jpg",
