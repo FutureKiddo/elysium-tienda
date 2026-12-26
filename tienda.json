@@ -1,7 +1,36 @@
 {
   "formato": 1,
-  "revision": 15,
+  "revision": 16,
   "programas": [
+    {
+      "id": "nemeus",
+      "nombre": "Nemeus",
+      "resumen": "Tu entreno del gym serie a serie: lo que toca hoy, descansos con aviso, récords y cómo vas mejorando.",
+      "descripcion": "Nemeus es para quien entrena por su cuenta en el gym y quiere ver que avanza sin apuntar nada en papel.\nAbres la app y ya sabes qué toca hoy: te lleva ejercicio a ejercicio, con el descanso contado y un aviso cuando hay que volver.\nApuntas peso y repeticiones en un momento, con lo de la última vez ya puesto, y al terminar ves tus récords del día.\nMira tus semanas seguidas, los kilos que mueves, tu peso y tus fotos de progreso, y cambia tu rutina cuando quieras.\nFunciona sin cuenta y tus entrenos se guardan en tu móvil. Si usas Glaux o Kosmia, al acabar el entreno se marca solo «Ir al gym».",
+      "novedades": "Nemeus ya es una app propia: se instala aparte de la versión anterior.\n¿Venías de Nemeus 1.7 o de Gym Tracker? Instala primero la 1.7.2 «puente» encima de la que tienes y luego esta: al abrirla te trae tus entrenos, tus fotos de progreso y tus ajustes, y te dice qué tienes que volver a activar.\nNuevo «Exportar todo, con fotos» en Ajustes: un solo archivo con tus datos y tus fotos de progreso. «Restaurar una copia» acepta ese archivo o una copia de antes.\nProgreso más corto: las gráficas de cada ejercicio tienen ahora su propia página, «Tus ejercicios», con todos los que has hecho.\nLa conexión con el PC se llama ahora Elysium, y tu enlace se conserva.",
+      "version": "2.0.0",
+      "publicado": "2026-12-26T23:28:09.2283060Z",
+      "tamano": 59607405,
+      "sha256": "0cd8dfc81ad1dd7fbcb0e6e625767f75fd57924f9b4dff52aafba7654cd44054",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/Nemeus-2.0.0.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/icono-ddae4bdc.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/captura-9d8e504d.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/captura-06575203.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/captura-7a9ce6c1.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/captura-a8a48b9b.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/captura-93baaae3.jpg"
+      ],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": "",
+      "color": "#F2704F",
+      "destacado": 3,
+      "paquete": "com.nocheconfy.nemeus",
+      "lema": "Tu entreno del gym, serie a serie",
+      "web": "https://futurekiddo.github.io/nemeus/"
+    },
     {
       "id": "elysium",
       "nombre": "Elysium",
