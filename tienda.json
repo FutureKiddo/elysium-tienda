@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 17,
+  "revision": 18,
   "programas": [
     {
       "id": "iridia",
@@ -25,11 +25,11 @@
       "argumentos": "",
       "registro": "",
       "abrir": "",
-      "color": "",
+      "color": "#C3A6FF",
       "destacado": 0,
-      "paquete": "",
-      "lema": "",
-      "web": ""
+      "paquete": "com.nocheconfy.iridia",
+      "lema": "Tu c?mara de pel?cula, con gu?a inteligente",
+      "web": "https://futurekiddo.github.io/iridia/"
     },
     {
       "id": "nemeus",
