@@ -1,18 +1,18 @@
 {
   "formato": 1,
-  "revision": 19,
+  "revision": 20,
   "programas": [
     {
       "id": "iridia",
       "nombre": "Iridia",
       "resumen": "La cámara que te ayuda a encuadrar, con colores de película y cámaras de antes.",
       "descripcion": "Iridia mira lo que tienes delante y te marca dónde hay una buena foto: tocas el encuadre que más te guste y te va diciendo hacia dónde mover el móvil hasta que encaja.\nElige entre películas de carrete y diecisiete cámaras de antes, cada una con su color, su grano, su flash y su marco: compactas con la fecha naranja, videocámaras de cinta, móviles de teclas e instantáneas.\n¿Quieres repetir una foto que has visto? Añádela desde tu galería y úsala de guía: la foto se hace sola cuando tu pose coincide.\nCon los mandos Pro decides la luz, el blanco y el enfoque a mano, con ayudas como las de las cámaras de cine.\nOrdena también las fotos del móvil: déjalas donde están, muévelas a una carpeta o mándalas a la papelera. Android te pide confirmar antes de aplicar cambios.",
-      "novedades": "Ordena las fotos del móvil: muévelas a carpetas o mándalas a la papelera, siempre con confirmación de Android. Las sugerencias se calculan en el dispositivo y tus fotos no se suben.\nBuscar foto marca los mejores encuadres de lo que ves y te lleva hasta ellos, y ya reconoce también animales y cosas, no solo personas, todo en el móvil y sin internet. Siete cámaras nuevas con sus propios ajustes, y las guías ahora salen de tu galería.",
-      "version": "0.3.0",
-      "publicado": "2026-12-27T02:07:46.5296323Z",
-      "tamano": 90002546,
-      "sha256": "58d0b400c4498355f35f25196e99571bd5f5a2731b574fc7657bd3e4212d5682",
-      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/Iridia-0.3.0.apk",
+      "novedades": "Corrige un cierre al iniciar en algunas instalaciones al actualizar el componente de tareas en segundo plano.",
+      "version": "0.3.1",
+      "publicado": "2026-12-27T06:35:56Z",
+      "tamano": 90202585,
+      "sha256": "fefc718f0623ed2e23fbb2dbbf3db367a013bfb9faf9fd198daa3a526338b220",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.1/Iridia-0.3.1.apk",
       "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/icono-b322748b.png",
       "capturas": [
         "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-47df3be7.jpg",
