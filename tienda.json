@@ -1,13 +1,13 @@
 {
   "formato": 1,
-  "revision": 18,
+  "revision": 19,
   "programas": [
     {
       "id": "iridia",
       "nombre": "Iridia",
-      "resumen": "La cÃ¡mara que te ayuda a encuadrar, con colores de pelÃ­cula y cÃ¡maras de antes.",
-      "descripcion": "Iridia mira lo que tienes delante y te marca dÃ³nde hay una buena foto: tocas el encuadre que mÃ¡s te guste y te va diciendo hacia dÃ³nde mover el mÃ³vil hasta que encaja.\nElige entre pelÃ­culas de carrete y diecisiete cÃ¡maras de antes, cada una con su color, su grano, su flash y su marco: compactas con la fecha naranja, videocÃ¡maras de cinta, mÃ³viles de teclas e instantÃ¡neas.\nÂ¿Quieres repetir una foto que has visto? AÃ±Ã¡dela desde tu galerÃ­a y Ãºsala de guÃ­a: la foto se hace sola cuando tu pose coincide.\nCon los mandos Pro decides la luz, el blanco y el enfoque a mano, con ayudas como las de las cÃ¡maras de cine.\nOrdena tambiÃ©n las fotos del mÃ³vil: dÃ©jalas donde estÃ¡n, muÃ©velas a una carpeta o mÃ¡ndalas a la papelera. Android te pide confirmar antes de aplicar cambios.",
-      "novedades": "Ordena las fotos del mÃ³vil: muÃ©velas a carpetas o mÃ¡ndalas a la papelera, siempre con confirmaciÃ³n de Android. Las sugerencias se calculan en el dispositivo y tus fotos no se suben.\nBuscar foto marca los mejores encuadres de lo que ves y te lleva hasta ellos, y ya reconoce tambiÃ©n animales y cosas, no solo personas, todo en el mÃ³vil y sin internet. Siete cÃ¡maras nuevas con sus propios ajustes, y las guÃ­as ahora salen de tu galerÃ­a.",
+      "resumen": "La cámara que te ayuda a encuadrar, con colores de película y cámaras de antes.",
+      "descripcion": "Iridia mira lo que tienes delante y te marca dónde hay una buena foto: tocas el encuadre que más te guste y te va diciendo hacia dónde mover el móvil hasta que encaja.\nElige entre películas de carrete y diecisiete cámaras de antes, cada una con su color, su grano, su flash y su marco: compactas con la fecha naranja, videocámaras de cinta, móviles de teclas e instantáneas.\n¿Quieres repetir una foto que has visto? Añádela desde tu galería y úsala de guía: la foto se hace sola cuando tu pose coincide.\nCon los mandos Pro decides la luz, el blanco y el enfoque a mano, con ayudas como las de las cámaras de cine.\nOrdena también las fotos del móvil: déjalas donde están, muévelas a una carpeta o mándalas a la papelera. Android te pide confirmar antes de aplicar cambios.",
+      "novedades": "Ordena las fotos del móvil: muévelas a carpetas o mándalas a la papelera, siempre con confirmación de Android. Las sugerencias se calculan en el dispositivo y tus fotos no se suben.\nBuscar foto marca los mejores encuadres de lo que ves y te lleva hasta ellos, y ya reconoce también animales y cosas, no solo personas, todo en el móvil y sin internet. Siete cámaras nuevas con sus propios ajustes, y las guías ahora salen de tu galería.",
       "version": "0.3.0",
       "publicado": "2026-12-27T02:07:46.5296323Z",
       "tamano": 90002546,
@@ -28,7 +28,7 @@
       "color": "#C3A6FF",
       "destacado": 0,
       "paquete": "com.nocheconfy.iridia",
-      "lema": "Tu c?mara de pel?cula, con gu?a inteligente",
+      "lema": "Tu cámara de película, con guía inteligente",
       "web": "https://futurekiddo.github.io/iridia/"
     },
     {
