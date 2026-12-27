@@ -1,7 +1,36 @@
 {
   "formato": 1,
-  "revision": 16,
+  "revision": 17,
   "programas": [
+    {
+      "id": "iridia",
+      "nombre": "Iridia",
+      "resumen": "La cÃ¡mara que te ayuda a encuadrar, con colores de pelÃ­cula y cÃ¡maras de antes.",
+      "descripcion": "Iridia mira lo que tienes delante y te marca dÃ³nde hay una buena foto: tocas el encuadre que mÃ¡s te guste y te va diciendo hacia dÃ³nde mover el mÃ³vil hasta que encaja.\nElige entre pelÃ­culas de carrete y diecisiete cÃ¡maras de antes, cada una con su color, su grano, su flash y su marco: compactas con la fecha naranja, videocÃ¡maras de cinta, mÃ³viles de teclas e instantÃ¡neas.\nÂ¿Quieres repetir una foto que has visto? AÃ±Ã¡dela desde tu galerÃ­a y Ãºsala de guÃ­a: la foto se hace sola cuando tu pose coincide.\nCon los mandos Pro decides la luz, el blanco y el enfoque a mano, con ayudas como las de las cÃ¡maras de cine.\nOrdena tambiÃ©n las fotos del mÃ³vil: dÃ©jalas donde estÃ¡n, muÃ©velas a una carpeta o mÃ¡ndalas a la papelera. Android te pide confirmar antes de aplicar cambios.",
+      "novedades": "Ordena las fotos del mÃ³vil: muÃ©velas a carpetas o mÃ¡ndalas a la papelera, siempre con confirmaciÃ³n de Android. Las sugerencias se calculan en el dispositivo y tus fotos no se suben.\nBuscar foto marca los mejores encuadres de lo que ves y te lleva hasta ellos, y ya reconoce tambiÃ©n animales y cosas, no solo personas, todo en el mÃ³vil y sin internet. Siete cÃ¡maras nuevas con sus propios ajustes, y las guÃ­as ahora salen de tu galerÃ­a.",
+      "version": "0.3.0",
+      "publicado": "2026-12-27T02:07:46.5296323Z",
+      "tamano": 90002546,
+      "sha256": "58d0b400c4498355f35f25196e99571bd5f5a2731b574fc7657bd3e4212d5682",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/Iridia-0.3.0.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/icono-b322748b.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-47df3be7.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-9a61c400.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-62ba857e.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-12aa7189.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/iridia%400.3.0/captura-8656f297.jpg"
+      ],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
+    },
     {
       "id": "nemeus",
       "nombre": "Nemeus",
@@ -9,7 +38,7 @@
       "descripcion": "Nemeus es para quien entrena por su cuenta en el gym y quiere ver que avanza sin apuntar nada en papel.\nAbres la app y ya sabes qué toca hoy: te lleva ejercicio a ejercicio, con el descanso contado y un aviso cuando hay que volver.\nApuntas peso y repeticiones en un momento, con lo de la última vez ya puesto, y al terminar ves tus récords del día.\nMira tus semanas seguidas, los kilos que mueves, tu peso y tus fotos de progreso, y cambia tu rutina cuando quieras.\nFunciona sin cuenta y tus entrenos se guardan en tu móvil. Si usas Glaux o Kosmia, al acabar el entreno se marca solo «Ir al gym».",
       "novedades": "Nemeus ya es una app propia: se instala aparte de la versión anterior.\n¿Venías de Nemeus 1.7 o de Gym Tracker? Instala primero la 1.7.2 «puente» encima de la que tienes y luego esta: al abrirla te trae tus entrenos, tus fotos de progreso y tus ajustes, y te dice qué tienes que volver a activar.\nNuevo «Exportar todo, con fotos» en Ajustes: un solo archivo con tus datos y tus fotos de progreso. «Restaurar una copia» acepta ese archivo o una copia de antes.\nProgreso más corto: las gráficas de cada ejercicio tienen ahora su propia página, «Tus ejercicios», con todos los que has hecho.\nLa conexión con el PC se llama ahora Elysium, y tu enlace se conserva.",
       "version": "2.0.0",
-      "publicado": "2026-12-26T23:28:09.2283060Z",
+      "publicado": "2026-12-26T23:28:09.228306Z",
       "tamano": 59607405,
       "sha256": "0cd8dfc81ad1dd7fbcb0e6e625767f75fd57924f9b4dff52aafba7654cd44054",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/nemeus%402.0.0/Nemeus-2.0.0.apk",
@@ -38,7 +67,7 @@
       "descripcion": "Elysium es para quien quiere tener su PC más a mano y más bonito, sin abrir mil ventanas.\nCon Ctrl+Shift+F12 sale la Interfaz encima de lo que estés haciendo: los avisos del móvil y del PC, lo que suena con su letra al segundo, el volumen de cada app y tus descargas.\nArriba de la pantalla vive la isla: te enseña la canción, las llamadas, los avisos y los temporizadores, y al abrirla tienes tu calendario, tus controles y un estante para dejar archivos.\nEn Ágora (Ctrl+Shift+F7) eliges entre treinta estilos, pones widgets en el escritorio, cambias el fondo de la barra y conectas el móvil, Google Calendar y Glaux.\nY desde su Tienda instalas y actualizas las apps de la familia con un clic: en el PC quedan como cualquier otro programa, y las del móvil se instalan con un código QR.",
       "novedades": "Cristal ahora se llama Elysium, y su ventana principal, Ágora.\nTienda nueva: el destacado en grande con el color de cada app, la familia en una fila y fichas con galería, novedades por puntos y «Leer más».\nLas apps de la familia con sus nombres nuevos: Glaux, Kosmia, Nemeus, Apolus e Iridia.\nStream Dock: el plugin ahora es de Elysium y trae 7 teclas para Apolus (lo que suena con su portada, pausa, siguiente, anterior, me gusta, Girar y abrir). Las teclas que ya tenías puestas se quedan en su sitio.\nTus ajustes, widgets y sesiones se quedan como estaban.",
       "version": "2026.12.26.2100",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 101526016,
       "sha256": "00c98c58105f04a0964b94cb0b87d786573e658030325420cb8aa1ce309aec12",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/Instalar-Elysium.exe",
@@ -68,7 +97,7 @@
       "descripcion": "Apolus es un reproductor de música para el PC, para quien quiere escuchar lo suyo y descubrir más sin complicarse.\nJunta la música de tu carpeta con la de YouTube Music: buscas, escuchas y guardas para cuando no tengas conexión.\nLas letras van palabra a palabra, y el sonido lo ajustas a tu gusto en el Laboratorio: ecualizador, sala, 8D.\nTe prepara mezclas con lo que escuchas, trae tus listas de Spotify o YouTube Music y te enseña qué suena a tus amigos.\nCon Elysium, la isla y las teclas de música lo ven y lo manejan, y desde el móvil puedes pasar la canción al PC.",
       "novedades": "Funciona con los botones del Stream Dock a través de Elysium: ves la portada, pausas, cambias de canción y das me gusta.\nCuenta con usuario y contraseña: entras con la misma en el móvil, la tablet y el PC y lo tienes todo junto.\nBienvenida nueva para elegir tus artistas y un recorrido corto que te enseña la app.\nMezclas de unas dos horas que siguen con artistas de tu misma onda, no al azar.\nAl acabar un álbum o una lista, la música sigue sola con canciones parecidas.\n«Tus gustos», en Tú: tus artistas y géneros, y puedes traerlos de capturas de tu Wrapped de Spotify o del Recap de YouTube Music.\nMenú en cada canción: añadirla a una lista o a la cola, ponerla ahora, ir al artista o al álbum. Y ya puedes crear tus propias listas.\nClic derecho en una canción para ver su menú.\nVa mejor en ordenadores de clase o de trabajo: ya no pide permiso al cortafuegos al abrirse, y en Ajustes tienes «Comprobar la conexión».\n«Girar» mezcla tu música con canciones nuevas que te pueden gustar.\nDiseño nuevo con degradados del color de cada portada, accesos rápidos en Inicio y «Explorar» por géneros en Buscar.\nTu perfil con banner de foto; tus horas de escucha solo las ves tú.\nOdisea: tu año en música contado en historias, del 1 de diciembre al 6 de enero. Y temas de Navidad que cambian solos.",
       "version": "0.30.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 79748608,
       "sha256": "3d1dfab298cf42637382e1e3d9b8af364f4434077f3ef26cf0e03a78f956f056",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus%400.30.0/Instalar-Apolus-0.30.0.exe",
@@ -95,7 +124,7 @@
       "descripcion": "Apolus es un reproductor de música para quien quiere escuchar lo suyo y descubrir más sin complicarse.\nJunta las canciones de tu móvil con las de YouTube Music: buscas, escuchas y guardas para cuando no tengas conexión.\nLas letras van palabra a palabra, al ritmo de la canción, y el sonido lo ajustas a tu gusto en el Laboratorio.\nTe prepara mezclas con lo que escuchas, trae tus listas de Spotify o YouTube Music y te enseña qué suena a tus amigos.\nSe entiende con Apolus del PC y de la tablet: pasas la canción de uno a otro o usas el móvil como mando.",
       "novedades": "Los widgets de Elysium ya enseñan lo que suena en Apolus y lo manejan, aunque Apolus esté cerrado.\nCuenta con usuario y contraseña: entras con la misma en el móvil, la tablet y el PC y lo tienes todo junto.\nBienvenida nueva para elegir tus artistas y un recorrido corto que te enseña la app.\nMezclas de unas dos horas que siguen con artistas de tu misma onda, no al azar.\nAl acabar un álbum o una lista, la música sigue sola con canciones parecidas.\n«Tus gustos», en Tú: tus artistas y géneros, y puedes traerlos de capturas de tu Wrapped de Spotify o del Recap de YouTube Music.\nMenú en cada canción: añadirla a una lista o a la cola, ponerla ahora, ir al artista o al álbum. Y ya puedes crear tus propias listas.\nMantén pulsada una canción para ver su menú. En Buscar ya no se abre el teclado solo.\nEn la tablet, a pantalla completa: desliza para cambiar de canción y toca dos veces para pausar.\n«Girar» mezcla tu música con canciones nuevas que te pueden gustar.\nDiseño nuevo con degradados del color de cada portada, accesos rápidos en Inicio y «Explorar» por géneros en Buscar.\nTu perfil con banner de foto; tus horas de escucha solo las ves tú.\nOdisea: tu año en música contado en historias, del 1 de diciembre al 6 de enero. Y temas de Navidad que cambian solos.",
       "version": "0.30.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 10014592,
       "sha256": "4f25fd274dbd77777cca77774a133d3bf69e1cd628280f46ba826a8b904dedba",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/Apolus-0.30.0.apk",
@@ -124,7 +153,7 @@
       "descripcion": "Glaux en el ordenador: la misma agenda de estudios que en tu móvil, pensada para la pantalla grande.\nHoy, la semana y tus asignaturas en columnas, con la barra a la izquierda y atajos de teclado.\nBusca lo que sea con Ctrl+K: tareas, temas, asignaturas y hasta lo que pone en tus PDF.\nAbre tus PDF al lado de los temas, subraya y escribe a mano.\nEstudia con el Pomodoro en grande o en una ventana pequeña siempre encima mientras usas otros programas.\nSe pone al día sola con tu móvil por la Wi-Fi de casa.\nCon la extensión Glaux Enfoque, las webs que te distraen se bloquean mientras estudias.\nGratis y sin anuncios.",
       "novedades": "Un diseño nuevo para el ordenador, en negro y verde oliva: Hoy, Semana, Asignaturas y Tú en columnas.\nBuscador con Ctrl+K, también dentro de tus PDF.\nClic derecho en una tarea para marcarla, cambiarle la fecha, editarla o borrarla.\nArrastra las tareas sin fecha a una clase del horario.\nLos PDF se abren al lado de los temas.\nFoco en grande y ventana pequeña siempre encima.\nLucero ahora se llama Glaux: tus datos se pasan solos la primera vez que la abres.\nLos hábitos pasan a Kosmia.",
       "version": "2.3.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 22162944,
       "sha256": "1abb52cb51a5525bef5637d5cedb0ed397c8f3d01fbb62f0f13ff0104536e14f",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/glaux%402.3.0/Glaux-2.3.0-Instalador.exe",
@@ -154,7 +183,7 @@
       "descripcion": "Glaux es tu agenda de estudios para el instituto.\nDe un vistazo ves la clase de ahora, lo que te toca estudiar hoy y los exámenes y entregas que se acercan.\nGuarda tus apuntes y PDF por asignatura, con su temario, tus notas y el diario de cada clase.\nEstudia por bloques con descansos: el tiempo se apunta en su asignatura.\nTodo se queda en tu móvil, sin cuenta y sin anuncios.",
       "novedades": "Lucero ahora se llama Glaux, con un diseño nuevo en negro y verde oliva.\nSi tenías Lucero, al abrir Glaux por primera vez te trae todos tus datos con un toque.\nTu día en una línea: clases, recreos, bloques de estudio y ratos libres.\nAbajo, siempre a mano: Semana, Apuntes, Tú y Ajustes.\nTu perfil, con tu foto y tu banner.\nExportar e importar por partes, y «Copiar la semana».\nLos hábitos pasan a Kosmia: un toque y te los llevas.",
       "version": "2.3.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 62547917,
       "sha256": "540d3f19cfe1b7db18ad41a105778c81cc774c0c3c58ed1df706e14df22caa80",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/glaux-para-android%402.3.0/Glaux-2.3.0.apk",
@@ -183,7 +212,7 @@
       "descripcion": "Kosmia en el ordenador, para quien quiere llevar sus hábitos sin coger el móvil: beber agua, leer, estudiar, entrenar.\nHoy, tu día por horas y tu semana se ven a la vez, y lo marcas todo con un clic o con el teclado (Espacio, +, Ctrl + N).\nEscribe «leer 20 min a las 22h» y el hábito se crea solo, con su aviso a esa hora, que te llega desde la bandeja aunque cierres la ventana.\nÚnete a tu casa con el mismo código que el móvil: lo que marcas en el PC sale en el móvil, y al revés.\nSi ya llevabas tus hábitos en Glaux, arrastra la copia a la ventana y se juntan con los tuyos.",
       "novedades": "Primera versión para Windows: la misma Kosmia del móvil, rediseñada para el ordenador.\nBarra lateral, Hoy en tres columnas, clic derecho en cada hábito y atajos de teclado para todo.\nSe sincroniza con el móvil y la tablet a través de tu casa, sin cuentas nuevas.\nAvisos a su hora desde la bandeja, y si quieres, se abre con Windows.",
       "version": "0.3.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 65901056,
       "sha256": "f65f4766e0cc3ca314b5e88d6e3c8c1013370202979e1680b090585a12e997f0",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia%400.3.0/Instalar-Kosmia.exe",
@@ -212,7 +241,7 @@
       "descripcion": "Kosmia es para quien quiere coger buenas costumbres sin agobiarse: beber agua, leer, estudiar, entrenar o dejar el móvil por la noche.\nEscribe «leer 20 min a las 22h» y el hábito se crea solo, con su aviso a esa hora.\nMarca lo que vas haciendo con un toque, también desde el aviso, y mira tu día por horas, tu semana y medio año de un vistazo.\nSi un día no puedes, un comodín guarda tu racha. Y si ya llevabas tus hábitos en Glaux, te los traes en un momento.",
       "novedades": "Trae tus hábitos de Glaux con un toque: se juntan con los tuyos, sin borrar nada.\nTus hábitos de hoy, en los widgets de Elysium Móvil: los marcas desde la pantalla de inicio.\nLos botones ya no se cortan en móviles estrechos.\nLos nombres nuevos de la familia: Glaux, Nemeus, Elysium y Ágora.",
       "version": "0.3.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 3602830,
       "sha256": "6bc81a40fc8ddfb372f5ac368e9032cc0265edd08228fec0445dbd3d4b140dac",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/Kosmia-0.3.0.apk",
@@ -241,7 +270,7 @@
       "descripcion": "Elysium para Android es el compañero de Elysium del PC, para quien quiere tener su ordenador a mano sin levantarse.\nVes lo que suena en el PC con su carátula y lo manejas desde el móvil: pausa, cambia de canción, mueve la barra o sube el volumen.\nEn Hoy tienes de un vistazo lo próximo de tu agenda y lo que toca entrenar con Nemeus.\nEn la pantalla de inicio pone los widgets de toda la familia, con el mismo cristal: tu música, tu horario y tus tareas, el entreno de hoy, tus hábitos, el tiempo, la próxima alarma y la batería de tus cascos.\nSe enlaza con un código de 6 cifras por la Wi-Fi de casa, y fuera de casa sigue funcionando con Tailscale.\nY desde su Tienda instalas y actualizas Apolus, Glaux, Kosmia, Nemeus e Iridia, con cada archivo comprobado antes de instalarlo.",
       "novedades": "Los widgets de la familia, ahora todos en Elysium: Música de Apolus, Horario y Tareas de Glaux, Hoy toca de Nemeus y Hábitos de Kosmia.\nWidgets nuevos de Elysium: Tiempo, Alarma y Cascos, con la batería de tus auriculares.\nDesde el widget marcas una tarea o un hábito, y manejas la música aunque Apolus esté cerrado.\nSi falta una app, su widget te dice si instalarla, actualizarla o abrirla, y te lleva a su ficha.\nLas fichas de la Tienda enlazan con la página de cada app.\nMás ligera: ahora ocupa unos 4 MB.",
       "version": "3.2.0",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
+      "publicado": "2026-12-26T21:02:34.655117Z",
       "tamano": 3896591,
       "sha256": "678119b074a43574374652b1bdb3425bc1eecad395373e2a1be456c7fe88ee63",
       "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium-para-android%403.2.0/Elysium-3.2.0.apk",
@@ -279,7 +308,12 @@
       "tipo": "android",
       "argumentos": "",
       "registro": "",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "enfoque",
@@ -297,32 +331,12 @@
       "tipo": "extension",
       "argumentos": "",
       "registro": "",
-      "abrir": ""
-    },
-    {
-      "id": "cristal",
-      "nombre": "Elysium",
-      "resumen": "La isla de arriba, la Interfaz y Ágora: tus avisos, tu música, tu día y la Tienda de la familia, a mano en tu PC.",
-      "descripcion": "Elysium es para quien quiere tener su PC más a mano y más bonito, sin abrir mil ventanas.\nCon Ctrl+Shift+F12 sale la Interfaz encima de lo que estés haciendo: los avisos del móvil y del PC, lo que suena con su letra al segundo, el volumen de cada app y tus descargas.\nArriba de la pantalla vive la isla: te enseña la canción, las llamadas, los avisos y los temporizadores, y al abrirla tienes tu calendario, tus controles y un estante para dejar archivos.\nEn Ágora (Ctrl+Shift+F7) eliges entre treinta estilos, pones widgets en el escritorio, cambias el fondo de la barra y conectas el móvil, Google Calendar y Glaux.\nY desde su Tienda instalas y actualizas las apps de la familia con un clic: en el PC quedan como cualquier otro programa, y las del móvil se instalan con un código QR.",
-      "novedades": "Cristal ahora se llama Elysium, y su ventana principal, Ágora.\nTienda nueva: el destacado en grande con el color de cada app, la familia en una fila y fichas con galería, novedades por puntos y «Leer más».\nLas apps de la familia con sus nombres nuevos: Glaux, Kosmia, Nemeus, Apolus e Iridia.\nStream Dock: el plugin ahora es de Elysium y trae 7 teclas para Apolus (lo que suena con su portada, pausa, siguiente, anterior, me gusta, Girar y abrir). Las teclas que ya tenías puestas se quedan en su sitio.\nTus ajustes, widgets y sesiones se quedan como estaban.",
-      "version": "2026.12.26.2100",
-      "publicado": "2026-12-26T21:02:34.6551170Z",
-      "tamano": 101526016,
-      "sha256": "00c98c58105f04a0964b94cb0b87d786573e658030325420cb8aa1ce309aec12",
-      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/Instalar-Elysium.exe",
-      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/icono-cdd1f75f.png",
-      "capturas": [
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-4305dc78.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-380584f0.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-70f3bd5c.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-e1b6b66c.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-95875b20.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-7fe4588b.jpg"
-      ],
-      "tipo": "instalador",
-      "argumentos": "",
-      "registro": "Elysium",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "generador-de-contrasenas",
@@ -340,7 +354,12 @@
       "tipo": "programa",
       "argumentos": "",
       "registro": "",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "creador-de-stickers",
@@ -358,7 +377,12 @@
       "tipo": "instalador",
       "argumentos": "",
       "registro": "",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "conversor",
@@ -381,7 +405,12 @@
       "tipo": "instalador",
       "argumentos": "",
       "registro": "",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "filee",
@@ -402,7 +431,12 @@
       "tipo": "instalador",
       "argumentos": "",
       "registro": "Filee",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "roomy",
@@ -423,7 +457,12 @@
       "tipo": "instalador",
       "argumentos": "",
       "registro": "Roomy",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     },
     {
       "id": "screenforge",
@@ -443,7 +482,12 @@
       "tipo": "instalador",
       "argumentos": "",
       "registro": "Screenforge",
-      "abrir": ""
+      "abrir": "",
+      "color": "",
+      "destacado": 0,
+      "paquete": "",
+      "lema": "",
+      "web": ""
     }
   ]
 }
