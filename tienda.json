@@ -1,7 +1,36 @@
 {
   "formato": 1,
-  "revision": 22,
+  "revision": 23,
   "programas": [
+    {
+      "id": "apolus-para-android",
+      "nombre": "Apolus para Android",
+      "resumen": "Tu música del móvil y de YouTube Music, con letras al segundo, mezclas a tu gusto y amigos.",
+      "descripcion": "Apolus es un reproductor de música para quien quiere escuchar lo suyo y descubrir más sin complicarse.\nJunta las canciones de tu móvil con las de YouTube Music: buscas, escuchas y guardas para cuando no tengas conexión.\nLas letras van palabra a palabra, al ritmo de la canción, y el sonido lo ajustas a tu gusto en el Laboratorio.\nTe prepara mezclas con lo que escuchas, trae tus listas de Spotify o YouTube Music y te enseña qué suena a tus amigos.\nSe entiende con Apolus del PC y de la tablet: pasas la canción de uno a otro o usas el móvil como mando.",
+      "novedades": "Ahora se firma con su propia clave: se actualiza encima, sin perder tu música, tus listas ni tu perfil.\nLos widgets de Elysium ya enseñan lo que suena en Apolus y lo manejan, aunque Apolus esté cerrado.\nCuenta con usuario y contraseña: entras con la misma en el móvil, la tablet y el PC y lo tienes todo junto.\nBienvenida nueva para elegir tus artistas y un recorrido corto que te enseña la app.\nMezclas de unas dos horas que siguen con artistas de tu misma onda, no al azar.\nAl acabar un álbum o una lista, la música sigue sola con canciones parecidas.\n«Tus gustos», en Tú: tus artistas y géneros, y puedes traerlos de capturas de tu Wrapped de Spotify o del Recap de YouTube Music.\nMenú en cada canción: añadirla a una lista o a la cola, ponerla ahora, ir al artista o al álbum. Y ya puedes crear tus propias listas.\nMantén pulsada una canción para ver su menú. En Buscar ya no se abre el teclado solo.\nEn la tablet, a pantalla completa: desliza para cambiar de canción y toca dos veces para pausar.\n«Girar» mezcla tu música con canciones nuevas que te pueden gustar.\nDiseño nuevo con degradados del color de cada portada, accesos rápidos en Inicio y «Explorar» por géneros en Buscar.\nTu perfil con banner de foto; tus horas de escucha solo las ves tú.\nOdisea: tu año en música contado en historias, del 1 de diciembre al 6 de enero. Y temas de Navidad que cambian solos.",
+      "version": "0.30.1",
+      "publicado": "2026-12-29T14:46:32.1169420Z",
+      "tamano": 10048935,
+      "sha256": "712cfd09be30d09b4465832f3f15ae1a54bf31bb989930063fd48c3aed3a3875",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/Apolus-0.30.1.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/icono-fb1df778.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/captura-7b6119dd.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/captura-0fd3a03d.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/captura-7dbbf658.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/captura-96f8cfe0.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.1/captura-7eba8fe0.jpg"
+      ],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": "",
+      "color": "#E9C46A",
+      "destacado": 0,
+      "paquete": "com.nocheconfy.apolus",
+      "lema": "Tu música, con la letra al segundo",
+      "web": "https://futurekiddo.github.io/apolus/"
+    },
     {
       "id": "kosmia-para-android",
       "nombre": "Kosmia",
@@ -143,35 +172,6 @@
       "color": "#E9C46A",
       "destacado": 1,
       "paquete": "",
-      "lema": "Tu música, con la letra al segundo",
-      "web": "https://futurekiddo.github.io/apolus/"
-    },
-    {
-      "id": "apolus-para-android",
-      "nombre": "Apolus para Android",
-      "resumen": "Tu música del móvil y de YouTube Music, con letras al segundo, mezclas a tu gusto y amigos.",
-      "descripcion": "Apolus es un reproductor de música para quien quiere escuchar lo suyo y descubrir más sin complicarse.\nJunta las canciones de tu móvil con las de YouTube Music: buscas, escuchas y guardas para cuando no tengas conexión.\nLas letras van palabra a palabra, al ritmo de la canción, y el sonido lo ajustas a tu gusto en el Laboratorio.\nTe prepara mezclas con lo que escuchas, trae tus listas de Spotify o YouTube Music y te enseña qué suena a tus amigos.\nSe entiende con Apolus del PC y de la tablet: pasas la canción de uno a otro o usas el móvil como mando.",
-      "novedades": "Los widgets de Elysium ya enseñan lo que suena en Apolus y lo manejan, aunque Apolus esté cerrado.\nCuenta con usuario y contraseña: entras con la misma en el móvil, la tablet y el PC y lo tienes todo junto.\nBienvenida nueva para elegir tus artistas y un recorrido corto que te enseña la app.\nMezclas de unas dos horas que siguen con artistas de tu misma onda, no al azar.\nAl acabar un álbum o una lista, la música sigue sola con canciones parecidas.\n«Tus gustos», en Tú: tus artistas y géneros, y puedes traerlos de capturas de tu Wrapped de Spotify o del Recap de YouTube Music.\nMenú en cada canción: añadirla a una lista o a la cola, ponerla ahora, ir al artista o al álbum. Y ya puedes crear tus propias listas.\nMantén pulsada una canción para ver su menú. En Buscar ya no se abre el teclado solo.\nEn la tablet, a pantalla completa: desliza para cambiar de canción y toca dos veces para pausar.\n«Girar» mezcla tu música con canciones nuevas que te pueden gustar.\nDiseño nuevo con degradados del color de cada portada, accesos rápidos en Inicio y «Explorar» por géneros en Buscar.\nTu perfil con banner de foto; tus horas de escucha solo las ves tú.\nOdisea: tu año en música contado en historias, del 1 de diciembre al 6 de enero. Y temas de Navidad que cambian solos.",
-      "version": "0.30.0",
-      "publicado": "2026-12-26T21:02:34.655117Z",
-      "tamano": 10014592,
-      "sha256": "4f25fd274dbd77777cca77774a133d3bf69e1cd628280f46ba826a8b904dedba",
-      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/Apolus-0.30.0.apk",
-      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/icono-fb1df778.png",
-      "capturas": [
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/captura-7b6119dd.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/captura-0fd3a03d.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/captura-7dbbf658.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/captura-96f8cfe0.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/apolus-para-android%400.30.0/captura-7eba8fe0.jpg"
-      ],
-      "tipo": "android",
-      "argumentos": "",
-      "registro": "",
-      "abrir": "",
-      "color": "#E9C46A",
-      "destacado": 0,
-      "paquete": "com.nocheconfy.apolus",
       "lema": "Tu música, con la letra al segundo",
       "web": "https://futurekiddo.github.io/apolus/"
     },
