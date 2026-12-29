@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "revision": 20,
+  "revision": 21,
   "programas": [
     {
       "id": "iridia",
@@ -337,6 +337,31 @@
       "paquete": "",
       "lema": "",
       "web": ""
+    },
+    {
+      "id": "cristal",
+      "nombre": "Elysium",
+      "resumen": "La isla de arriba, la Interfaz y Ágora: tus avisos, tu música, tu día y la Tienda de la familia, a mano en tu PC.",
+      "descripcion": "Elysium es para quien quiere tener su PC más a mano y más bonito, sin abrir mil ventanas.\nCon Ctrl+Shift+F12 sale la Interfaz encima de lo que estés haciendo: los avisos del móvil y del PC, lo que suena con su letra al segundo, el volumen de cada app y tus descargas.\nArriba de la pantalla vive la isla: te enseña la canción, las llamadas, los avisos y los temporizadores, y al abrirla tienes tu calendario, tus controles y un estante para dejar archivos.\nEn Ágora (Ctrl+Shift+F7) eliges entre treinta estilos, pones widgets en el escritorio, cambias el fondo de la barra y conectas el móvil, Google Calendar y Glaux.\nY desde su Tienda instalas y actualizas las apps de la familia con un clic: en el PC quedan como cualquier otro programa, y las del móvil se instalan con un código QR.",
+      "novedades": "Cristal ahora se llama Elysium, y su ventana principal, Ágora.\nTienda nueva: el destacado en grande con el color de cada app, la familia en una fila y fichas con galería, novedades por puntos y «Leer más».\nLas apps de la familia con sus nombres nuevos: Glaux, Kosmia, Nemeus, Apolus e Iridia.\nStream Dock: el plugin ahora es de Elysium y trae 7 teclas para Apolus (lo que suena con su portada, pausa, siguiente, anterior, me gusta, Girar y abrir). Las teclas que ya tenías puestas se quedan en su sitio.\nTus ajustes, widgets y sesiones se quedan como estaban.",
+      "version": "2026.12.26.2100",
+      "publicado": "2026-12-26T21:02:34.655117Z",
+      "tamano": 101526016,
+      "sha256": "00c98c58105f04a0964b94cb0b87d786573e658030325420cb8aa1ce309aec12",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/Instalar-Elysium.exe",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/icono-cdd1f75f.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-4305dc78.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-380584f0.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-70f3bd5c.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-e1b6b66c.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-95875b20.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/elysium%402026.12.26.2100/captura-7fe4588b.jpg"
+      ],
+      "tipo": "instalador",
+      "argumentos": "",
+      "registro": "Elysium",
+      "abrir": ""
     },
     {
       "id": "generador-de-contrasenas",
