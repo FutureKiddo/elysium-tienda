@@ -1,7 +1,36 @@
 {
   "formato": 1,
-  "revision": 21,
+  "revision": 22,
   "programas": [
+    {
+      "id": "kosmia-para-android",
+      "nombre": "Kosmia",
+      "resumen": "Tus hábitos de cada día, con avisos a tu hora y rachas que aguantan un mal día.",
+      "descripcion": "Kosmia es para quien quiere coger buenas costumbres sin agobiarse: beber agua, leer, estudiar, entrenar o dejar el móvil por la noche.\nEscribe «leer 20 min a las 22h» y el hábito se crea solo, con su aviso a esa hora.\nMarca lo que vas haciendo con un toque, también desde el aviso, y mira tu día por horas, tu semana y medio año de un vistazo.\nSi un día no puedes, un comodín guarda tu racha. Y si ya llevabas tus hábitos en Glaux, te los traes en un momento.",
+      "novedades": "Ahora se firma con su propia clave: se actualiza encima, sin perder tus hábitos ni tus rachas.\nTrae tus hábitos de Glaux con un toque: se juntan con los tuyos, sin borrar nada.\nTus hábitos de hoy, en los widgets de Elysium Móvil: los marcas desde la pantalla de inicio.\nLos botones ya no se cortan en móviles estrechos.\nLos nombres nuevos de la familia: Glaux, Nemeus, Elysium y Ágora.",
+      "version": "0.3.1",
+      "publicado": "2026-12-29T14:38:42.3316480Z",
+      "tamano": 3614093,
+      "sha256": "94bf22381624327581f0a0698e136b70a3577a34bc93c80b6db5e4ba8553825f",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/Kosmia-0.3.1.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/icono-5038947c.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/captura-1fea0842.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/captura-d3873d2f.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/captura-f32c20c0.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/captura-eb159e9a.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.1/captura-177bd6b8.jpg"
+      ],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": "",
+      "color": "#6FD3D3",
+      "destacado": 4,
+      "paquete": "com.nocheconfy.kosmia",
+      "lema": "Buenas costumbres, sin agobios",
+      "web": "https://futurekiddo.github.io/kosmia/"
+    },
     {
       "id": "iridia",
       "nombre": "Iridia",
@@ -231,35 +260,6 @@
       "color": "#6FD3D3",
       "destacado": 0,
       "paquete": "",
-      "lema": "Buenas costumbres, sin agobios",
-      "web": "https://futurekiddo.github.io/kosmia/"
-    },
-    {
-      "id": "kosmia-para-android",
-      "nombre": "Kosmia",
-      "resumen": "Tus hábitos de cada día, con avisos a tu hora y rachas que aguantan un mal día.",
-      "descripcion": "Kosmia es para quien quiere coger buenas costumbres sin agobiarse: beber agua, leer, estudiar, entrenar o dejar el móvil por la noche.\nEscribe «leer 20 min a las 22h» y el hábito se crea solo, con su aviso a esa hora.\nMarca lo que vas haciendo con un toque, también desde el aviso, y mira tu día por horas, tu semana y medio año de un vistazo.\nSi un día no puedes, un comodín guarda tu racha. Y si ya llevabas tus hábitos en Glaux, te los traes en un momento.",
-      "novedades": "Trae tus hábitos de Glaux con un toque: se juntan con los tuyos, sin borrar nada.\nTus hábitos de hoy, en los widgets de Elysium Móvil: los marcas desde la pantalla de inicio.\nLos botones ya no se cortan en móviles estrechos.\nLos nombres nuevos de la familia: Glaux, Nemeus, Elysium y Ágora.",
-      "version": "0.3.0",
-      "publicado": "2026-12-26T21:02:34.655117Z",
-      "tamano": 3602830,
-      "sha256": "6bc81a40fc8ddfb372f5ac368e9032cc0265edd08228fec0445dbd3d4b140dac",
-      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/Kosmia-0.3.0.apk",
-      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/icono-5038947c.png",
-      "capturas": [
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/captura-1fea0842.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/captura-d3873d2f.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/captura-f32c20c0.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/captura-eb159e9a.jpg",
-        "https://github.com/FutureKiddo/elysium-tienda/releases/download/kosmia-para-android%400.3.0/captura-177bd6b8.jpg"
-      ],
-      "tipo": "android",
-      "argumentos": "",
-      "registro": "",
-      "abrir": "",
-      "color": "#6FD3D3",
-      "destacado": 4,
-      "paquete": "com.nocheconfy.kosmia",
       "lema": "Buenas costumbres, sin agobios",
       "web": "https://futurekiddo.github.io/kosmia/"
     },
