@@ -1,7 +1,44 @@
 {
   "formato": 1,
-  "revision": 26,
+  "revision": 27,
   "programas": [
+    {
+      "id": "graphis",
+      "nombre": "Graphis",
+      "resumen": "Dibuja y toma apuntes a mano, con cuadernos para cada asignatura y herramientas que se notan.",
+      "descripcion": "Graphis es tu cuaderno de dibujo y de apuntes a mano, para el lápiz de la tablet o el dedo.\nOrdena tus notas en cuadernos de Asignaturas y Personales, cada uno con su color; las sueltas van a «Sin cuaderno».\nSeis herramientas que se notan distintas: pluma, lápiz, pincel, caligrafía, rotulador y subrayador, cada una con su color y su grosor, y la goma.\nCon «Solo lápiz», el lápiz dibuja y los dedos mueven la hoja y hacen zoom. Los trazos son vectores: acercas mucho y no se pierde detalle.\nComparte en PDF, PNG o JPG, varias notas a la vez si quieres. Todo se queda en tu aparato: sin cuenta y sin internet.",
+      "novedades": "Kora ahora se llama Graphis, con icono nuevo: una pluma de ave.\nAl abrirla se trae tus notas y tus ajustes de la app de antes, y luego te ofrece quitarla. Desde la Tienda de Elysium se hace todo solo.\nLas tarjetas de la biblioteca ya no cortan el texto en la esquina.",
+      "version": "0.5.0",
+      "publicado": "2026-12-30T19:50:32.8877170Z",
+      "tamano": 8556330,
+      "sha256": "b71757c8c83d281a028a6593932352277cd79d8256167165249d45895864451f",
+      "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/Graphis-0.5.0.apk",
+      "icono": "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/icono-fc37763e.png",
+      "capturas": [
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-4010a4e3.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-14415d8b.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-2be65036.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-53418d53.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-95e1168e.jpg",
+        "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/captura-1d5d6861.jpg"
+      ],
+      "tipo": "android",
+      "argumentos": "",
+      "registro": "",
+      "abrir": "",
+      "color": "#8FB4FF",
+      "destacado": 0,
+      "paquete": "com.nocheconfy.graphis",
+      "lema": "Apuntes y dibujos a mano",
+      "web": "https://futurekiddo.github.io/graphis/",
+      "puente": {
+        "paquete": "com.nocheconfy.kora",
+        "version": "0.4.1",
+        "archivo": "https://github.com/FutureKiddo/elysium-tienda/releases/download/graphis%400.5.0/Graphis-antes-0.4.1-puente.apk",
+        "sha256": "fb1ffeb3d5c600603adf16cf59d39a4a749137867ddcdcbed5665e1e1092649e",
+        "tamano": 8556342
+      }
+    },
     {
       "id": "elysium-para-android",
       "nombre": "Elysium para Android",
